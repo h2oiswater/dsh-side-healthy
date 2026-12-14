@@ -3,7 +3,7 @@
 [![npm](https://img.shields.io/npm/v/dsh-side-exercise.svg)](https://www.npmjs.com/package/dsh-side-exercise)
 [![license](https://img.shields.io/github/license/h2oiswater/dsh-side-healthy.svg)](LICENSE)
 
-DeepSeek Harness 右侧栏的久坐提醒与工位活动插件。到点弹出一条静音提示，随机或手选一项 11 项之一的活动：起身短走、肩颈放松、坐姿活动或椅子坐站。每次只做 2–5 分钟，不打断当前输入。
+DeepSeek Harness 右侧栏的久坐提醒与工位活动插件。到点弹出一条静音提示，随机或手选 11 项活动之一：起身短走、肩颈放松、坐姿活动或椅子坐站。每项 2–5 分钟，不打断当前输入。
 
 ![工位活动首页与到点提醒](docs/reminder.png)
 
