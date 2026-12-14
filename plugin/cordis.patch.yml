@@ -1,0 +1,4 @@
+- insert:
+    - id: dsh-side-exercise
+      name: dsh-side-exercise
+      config: {}

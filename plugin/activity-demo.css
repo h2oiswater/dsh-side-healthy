@@ -1,0 +1,101 @@
+.dsh-exercise-pose-demo {
+  --exercise-pose-ink: var(--dsw-alias-label-primary, CanvasText);
+  --exercise-pose-accent: var(--dsw-alias-state-business-primary, Highlight);
+  --exercise-pose-surface: var(--dsw-alias-illustration-surface, Canvas);
+  display: grid;
+  gap: 8px;
+  min-width: 0;
+}
+
+.dsh-exercise-pose-stage {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 4px;
+  padding: 4px;
+  border-radius: 8px;
+  background: var(--dsw-alias-illustration-background, Canvas);
+}
+
+.dsh-exercise-pose-frame {
+  display: grid;
+  place-items: center;
+  min-width: 0;
+  border: 1px solid transparent;
+  border-radius: 5px;
+}
+
+.dsh-exercise-pose-frame[data-current='true'] {
+  border-color: var(--exercise-pose-accent);
+  background: var(--exercise-pose-surface);
+}
+
+.dsh-exercise-pose-frame svg {
+  display: block;
+  width: min(100%, 86px);
+  height: auto;
+  fill: none;
+  stroke: var(--exercise-pose-ink);
+  stroke-width: 1.6;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.dsh-exercise-pose-body {
+  fill: var(--exercise-pose-surface);
+}
+
+.dsh-exercise-pose-face {
+  stroke-width: 1.8;
+}
+
+.dsh-exercise-pose-limb,
+.dsh-exercise-pose-active {
+  stroke-width: 3.6;
+}
+
+.dsh-exercise-pose-active,
+.dsh-exercise-pose-joint,
+.dsh-exercise-pose-arrow {
+  stroke: var(--exercise-pose-accent);
+}
+
+.dsh-exercise-pose-joint,
+.dsh-exercise-pose-arrow {
+  stroke-width: 2;
+}
+
+.dsh-exercise-pose-rear-limb {
+  stroke-width: 2.5;
+}
+
+.dsh-exercise-pose-support,
+.dsh-exercise-pose-rear-limb,
+.dsh-exercise-pose-guide,
+.dsh-exercise-pose-reference {
+  stroke: var(--dsw-alias-label-secondary, GrayText);
+}
+
+.dsh-exercise-pose-guide,
+.dsh-exercise-pose-reference {
+  stroke-width: 1;
+}
+
+.dsh-exercise-pose-reference {
+  stroke-dasharray: 2 3;
+}
+
+.dsh-exercise-pose-symbol {
+  display: inline-block;
+  width: 0;
+  height: 0;
+  margin-inline-end: 6px;
+  border-inline-start: 7px solid currentColor;
+  border-block: 4px solid transparent;
+}
+
+.dsh-exercise-pose-symbol[data-playing='true'] {
+  width: 7px;
+  height: 7px;
+  border: 0;
+  background: currentColor;
+}

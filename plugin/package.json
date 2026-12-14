@@ -1,0 +1,63 @@
+{
+  "name": "dsh-side-exercise",
+  "version": "0.3.0",
+  "type": "module",
+  "description": "Quiet desk-break reminders and 11 guided micro-activities for the DeepSeek Harness right sidebar.",
+  "license": "MIT",
+  "author": "h2oiswater",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/h2oiswater/dsh-side-healthy.git",
+    "directory": "plugin"
+  },
+  "homepage": "https://github.com/h2oiswater/dsh-side-healthy",
+  "bugs": {
+    "url": "https://github.com/h2oiswater/dsh-side-healthy/issues"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "desk-break",
+    "reminder",
+    "stretch",
+    "wellness"
+  ],
+  "engines": {
+    "dsh": "^0.3.0-rc.1"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./dist/client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "dist/client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg"
+  ],
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-layout",
+        "@deepseek-ai/dsh-client-ui-sidebar-right"
+      ]
+    }
+  },
+  "scripts": {
+    "build": "node build.mjs",
+    "verify": "node ../verify-poc.mjs",
+    "prepack": "npm run build"
+  },
+  "devDependencies": { "esbuild": "0.25.12" }
+}

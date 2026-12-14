@@ -1,0 +1,11 @@
+.DS_Store
+node_modules/
+*.tgz
+*.zip
+*.log
+.env
+.env.*
+.npmrc
+docs/.*-full.webp
+docs/.*-crop.png
+.dsh-*
