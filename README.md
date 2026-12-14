@@ -56,10 +56,10 @@ DeepSeek Harness 右侧栏的久坐提醒与工位活动插件。到点弹出一
 dsh-side-exercise
 ```
 
-如果当前版本只接受本地路径，先下载压缩包再安装：
+如果当前版本只接受本地路径，先下载 npm 压缩包（在仓库的 `plugin` 目录执行 `npm pack`）：
 
 ```sh
-npm pack dsh-side-exercise
+npm pack
 ```
 
 然后在 **插件 → 添加插件** 中选择生成的 `dsh-side-exercise-0.3.0.tgz`。
